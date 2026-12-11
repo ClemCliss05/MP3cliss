@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project>
+  <fileVersion>
+    <major>6</major>
+    <minor>8</minor>
+    <build>0</build>
+  </fileVersion>
+  <title>MP3cliss</title>
+  <author>ClemCliss</author>
+  <description>Portable MP3 player - stripboard prototype</description>
+  <width value="29.0" unit="cm"/>
+  <height value="21.0" unit="cm"/>
+  <gridSpacing value="0.1" unit="in"/>
+  <dotSpacing>1</dotSpacing>
+  <components>
+    <diylc.boards.VeroBoard>
+      <id>24b83955-681c-4730-bfb1-efe9e1422465</id>
+      <name>MP3board</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="5.4" y="4.3"/>
+        <point x="7.8" y="3.1"/>
+      </controlPoints>
+      <firstPoint x="5.4" y="3.1"/>
+      <secondPoint x="7.8" y="4.3"/>
+      <boardColor hex="f8ebb3"/>
+      <borderColor hex="ada47d"/>
+      <coordinateColor hex="b6b6b6"/>
+      <xType>Numbers</xType>
+      <coordinateOrigin>Bottom_Left</coordinateOrigin>
+      <coordinateDisplay>One_Side</coordinateDisplay>
+      <yType>Letters</yType>
+      <length value="60.96" unit="mm"/>
+      <width value="30.48" unit="mm"/>
+      <mode>TwoPoints</mode>
+      <boardUndersideDisplay>NONE</boardUndersideDisplay>
+      <undersideOffset value="0.1" unit="in"/>
+      <undersideTransparency>true</undersideTransparency>
+      <spacing value="0.1" unit="in"/>
+      <stripColor hex="da8a67"/>
+      <orientation>VERTICAL</orientation>
+    </diylc.boards.VeroBoard>
+    <diylc.electromechanical.MiniToggleSwitch>
+      <id>63324184-3e40-40e9-a949-ff40d3cc6891</id>
+      <name defined-in="diylc.AbstractComponent">SWmain</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="5.6" y="4.15"/>
+        <point x="5.7" y="4.15"/>
+        <point x="5.8" y="4.15"/>
+        <point x="5.6" y="4.05"/>
+        <point x="5.7" y="4.05"/>
+        <point x="5.8" y="4.05"/>
+      </controlPoints>
+      <switchType>DPDT</switchType>
+      <orientation>HORIZONTAL</orientation>
+      <spacing value="2.54" unit="mm"/>
+      <bodyColor hex="3299cc"/>
+      <borderColor hex="236b8e"/>
+      <terminalPadColor hex="287ba4"/>
+      <terminalColor hex="eeeeee"/>
+      <selectedPosition>0</selectedPosition>
+      <showMarkers>false</showMarkers>
+    </diylc.electromechanical.MiniToggleSwitch>
+    <diylc.shapes.Rectangle>
+      <id>4fb11697-9a70-4755-ae0d-e005dffa37c5</id>
+      <name>RECT1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="6.955" y="4.145"/>
+        <point x="7.74240157" y="3.35759843"/>
+      </controlPoints>
+      <firstPoint x="6.955" y="3.35759843"/>
+      <secondPoint x="7.74240157" y="4.145"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="0.2" unit="mm"/>
+      <length value="2.0" unit="cm"/>
+      <width value="2.0" unit="cm"/>
+      <mode>Explicit</mode>
+      <edgeRadius value="0.0" unit="mm"/>
+    </diylc.shapes.Rectangle>
+    <diylc.electromechanical.PinHeader>
+      <id>46a1b999-c32a-4957-88f6-45875eed6267</id>
+      <name>MP3_Left</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="7.0" y="4.1"/>
+        <point x="7.1" y="4.1"/>
+        <point x="7.2" y="4.1"/>
+        <point x="7.3" y="4.1"/>
+        <point x="7.4" y="4.1"/>
+        <point x="7.5" y="4.1"/>
+        <point x="7.6" y="4.1"/>
+        <point x="7.7" y="4.1"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>8</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <nodeNames>VCC, RX, TX, DAC_R, DAC_L, SPK_1, GND, SPK_2</nodeNames>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>567f1935-af99-462d-a21b-fc79c14138dc</id>
+      <name>MP3_Right</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="7.0" y="3.4"/>
+        <point x="7.1" y="3.4"/>
+        <point x="7.2" y="3.4"/>
+        <point x="7.3" y="3.4"/>
+        <point x="7.4" y="3.4"/>
+        <point x="7.5" y="3.4"/>
+        <point x="7.6" y="3.4"/>
+        <point x="7.7" y="3.4"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>8</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <nodeNames>BUSY, USB-, USB+, ADKEY_2, ADKEY_1, IO_2, GND, IO_1</nodeNames>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.shapes.Ellipse>
+      <id>4869afb3-94e4-47ff-8e7a-754899a18638</id>
+      <name>ELL1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="6.955" y="3.785"/>
+        <point x="7.02" y="3.72"/>
+      </controlPoints>
+      <firstPoint x="6.955" y="3.72"/>
+      <secondPoint x="7.02" y="3.785"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="0.2" unit="mm"/>
+      <length value="1.651" unit="mm"/>
+      <width value="1.651" unit="mm"/>
+      <mode>TwoPoints</mode>
+    </diylc.shapes.Ellipse>
+    <diylc.misc.Label>
+      <id>462acab7-c69d-48a5-8887-6a4e3d56448c</id>
+      <name>LAB1</name>
+      <point x="7.05" y="3.74"/>
+      <text>MP3-TF-16P V3.0</text>
+      <font name="Dialog.plain" size="10" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_270</orientation>
+    </diylc.misc.Label>
+    <diylc.connectivity.CopperTrace>
+      <id>ce7df539-9f52-4b6d-9054-de3ca945a3a6</id>
+      <name>VCC</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="5.9" y="4.2"/>
+        <point x="7.0" y="4.2"/>
+        <point x="6.45" y="4.2"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="ff0000"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>303ff50c-f262-4d78-8fa1-8bbedffc244d</id>
+      <name>GND</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="5.9" y="4.0"/>
+        <point x="6.3" y="4.3"/>
+        <point x="7.2" y="4.1"/>
+        <point x="7.6" y="4.2"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>fe0ca868-f843-4ad7-bda8-706e13705fc4</id>
+      <name>SPK_2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.7" y="4.2"/>
+        <point x="8.0" y="4.2"/>
+        <point x="8.3" y="4.2"/>
+        <point x="8.6" y="4.2"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.5" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>91b0f0f6-9931-418c-a16f-42c137086311</id>
+      <name>SPK_1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.5" y="4.2"/>
+        <point x="7.4" y="4.3"/>
+        <point x="8.1" y="4.3"/>
+        <point x="8.6" y="4.3"/>
+      </controlPoints2>
+      <color hex="0000cc"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.5" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>b5de7793-5da3-4b66-911d-5e76d79811bc</id>
+      <name>ADKEY_1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.4" y="3.3"/>
+        <point x="6.6" y="3.1"/>
+        <point x="7.0" y="3.6"/>
+        <point x="6.7" y="3.6"/>
+      </controlPoints2>
+      <color hex="009900"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>e9e3c56c-a5b5-4db9-ad16-058e64cda158</id>
+      <name>ADKEY_1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="6.7" y="3.6"/>
+        <point x="6.4" y="3.6"/>
+        <point x="6.4" y="3.6"/>
+        <point x="6.2" y="3.6"/>
+      </controlPoints2>
+      <color hex="009900"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>539b4bde-e781-4039-847d-54e6e918a144</id>
+      <name>GND</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="6.9" y="3.6"/>
+        <point x="6.9" y="3.4"/>
+        <point x="6.7" y="3.4"/>
+        <point x="6.7" y="3.4"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>1c0102a2-9520-4598-b656-89b897233106</id>
+      <name>GND</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.6" y="3.3"/>
+        <point x="7.4" y="3.2"/>
+        <point x="7.2" y="3.2"/>
+        <point x="7.0" y="3.3"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.passive.Resistor>
+      <id>22ca6b46-ec40-4120-b9fa-d20b4a4712cc</id>
+      <name>Rnext_V+</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="7.0" unit="mm"/>
+      <width value="2.2" unit="mm"/>
+      <points>
+        <point x="6.7" y="4.0"/>
+        <point x="6.9" y="3.7"/>
+        <point x="6.8" y="3.85"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="9100.0" unit="R"/>
+      <power>HALF</power>
+      <colorCode>_5_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.electromechanical.TactileMicroSwitch>
+      <id>ad668d48-0057-4d7a-a8f4-df05928e9bc3</id>
+      <name>SWnext_V+</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="6.4" y="3.7"/>
+        <point x="6.4" y="3.9"/>
+        <point x="6.7" y="3.7"/>
+        <point x="6.7" y="3.9"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="000000"/>
+      <caseSize value="6.0" unit="mm"/>
+      <pinSpacing value="5.08" unit="mm"/>
+      <rowSpacing value="7.62" unit="mm"/>
+      <pinPairingMode>Opposite</pinPairingMode>
+      <selectedPosition>0</selectedPosition>
+    </diylc.electromechanical.TactileMicroSwitch>
+    <diylc.passive.Resistor>
+      <id>ae43b626-393d-4ceb-a50e-25a2865d262f</id>
+      <name>Rplay_pause</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="7.0" unit="mm"/>
+      <width value="2.2" unit="mm"/>
+      <points>
+        <point x="6.2" y="4.0"/>
+        <point x="6.7" y="4.1"/>
+        <point x="6.45" y="4.05"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="9100.0" unit="R"/>
+      <power>HALF</power>
+      <colorCode>_5_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.passive.Resistor>
+      <id>be14a593-a1ab-4186-b895-293104fc37d8</id>
+      <name>Rprev_V-</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="7.0" unit="mm"/>
+      <width value="2.2" unit="mm"/>
+      <points>
+        <point x="6.7" y="3.2"/>
+        <point x="7.0" y="3.2"/>
+        <point x="6.85" y="3.2"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="15000.0" unit="R"/>
+      <power>HALF</power>
+      <colorCode>_5_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.electromechanical.TactileMicroSwitch>
+      <id>ae080c9f-5127-4040-8fce-8d00253610b1</id>
+      <name>SWprev_V-</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="6.4" y="3.3"/>
+        <point x="6.4" y="3.5"/>
+        <point x="6.7" y="3.3"/>
+        <point x="6.7" y="3.5"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="000000"/>
+      <caseSize value="6.0" unit="mm"/>
+      <pinSpacing value="5.08" unit="mm"/>
+      <rowSpacing value="7.62" unit="mm"/>
+      <pinPairingMode>Opposite</pinPairingMode>
+      <selectedPosition>0</selectedPosition>
+    </diylc.electromechanical.TactileMicroSwitch>
+    <diylc.electromechanical.TactileMicroSwitch>
+      <id>7f38be2f-2fcd-4704-a4d9-7b21c0953e9f</id>
+      <name>SWplay_pause</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="5.9" y="3.7"/>
+        <point x="5.9" y="3.9"/>
+        <point x="6.2" y="3.7"/>
+        <point x="6.2" y="3.9"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="000000"/>
+      <caseSize value="6.0" unit="mm"/>
+      <pinSpacing value="5.08" unit="mm"/>
+      <rowSpacing value="7.62" unit="mm"/>
+      <pinPairingMode>Opposite</pinPairingMode>
+      <selectedPosition>0</selectedPosition>
+    </diylc.electromechanical.TactileMicroSwitch>
+    <diylc.passive.Resistor>
+      <id>a9c48919-0399-4d80-8957-12aa1adc1367</id>
+      <name>RloopAll</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="7.0" unit="mm"/>
+      <width value="2.2" unit="mm"/>
+      <points>
+        <point x="6.2" y="3.2"/>
+        <point x="5.8" y="3.2"/>
+        <point x="6.0" y="3.2"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="18000.0" unit="R"/>
+      <power>HALF</power>
+      <colorCode>_5_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.electromechanical.TactileMicroSwitch>
+      <id>2404b1c7-7a79-4429-9d70-25a90e3e1b72</id>
+      <name>SWloopAll</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="5.9" y="3.3"/>
+        <point x="5.9" y="3.5"/>
+        <point x="6.2" y="3.3"/>
+        <point x="6.2" y="3.5"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="000000"/>
+      <caseSize value="6.0" unit="mm"/>
+      <pinSpacing value="5.08" unit="mm"/>
+      <rowSpacing value="7.62" unit="mm"/>
+      <pinPairingMode>Opposite</pinPairingMode>
+      <selectedPosition>0</selectedPosition>
+    </diylc.electromechanical.TactileMicroSwitch>
+    <diylc.shapes.Ellipse>
+      <id>f4a60895-776d-411b-846f-4fc56589a210</id>
+      <name>SPEAKER 3W</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="8.6" y="3.955"/>
+        <point x="9.2" y="4.555"/>
+      </controlPoints>
+      <firstPoint x="8.6" y="3.955"/>
+      <secondPoint x="9.2" y="4.555"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="1.0" unit="mm"/>
+      <length value="15.24" unit="mm"/>
+      <width value="15.24" unit="mm"/>
+      <mode>TwoPoints</mode>
+    </diylc.shapes.Ellipse>
+    <diylc.connectivity.CutLine>
+      <id>efbb8b6e-7e49-4386-8dc6-785d69f0efd4</id>
+      <name>CL1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.15" y="3.445"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>ccc379dd-0cd6-40bf-a6a7-da7e34a78b44</id>
+      <name>CL2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.15" y="3.755"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>d2a345e4-7f0f-452f-84b3-88d91a3771e0</id>
+      <name>CL3</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.65" y="3.445"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>533ceed8-318c-41db-8ba9-c0310df394ff</id>
+      <name>CL4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.645" y="3.76"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>ea32bfdb-575c-4a37-8b0a-96c6d17cc9e9</id>
+      <name>CL6</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="22.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.86" y="3.76"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.electromechanical.PinHeader>
+      <id>ec6693b3-0d2a-4db7-ab20-10091f708d4a</id>
+      <name>PH1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="5.5" y="4.2"/>
+        <point x="5.5" y="4.1"/>
+        <point x="5.5" y="4.0"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>3</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <nodeNames></nodeNames>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.misc.Label>
+      <id>b35156b9-60b1-4fcd-91fc-eb034553fadc</id>
+      <name>LAB2</name>
+      <point x="8.896" y="4.252"/>
+      <text>SPEAKER 3W</text>
+      <font name="Dialog.plain" size="14" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.connectivity.CutLine>
+      <id>5b060a89-690c-4fed-962b-e3456daae965</id>
+      <name>CL5</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="12.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="5.445" y="4.1"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CopperTrace>
+      <id>1bc679a5-6daa-427b-9ec1-810e3bee8e9a</id>
+      <name>VCCunder</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="5.5" y="4.2"/>
+        <point x="5.6" y="4.15"/>
+        <point x="5.55" y="4.175"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="ff9900"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>1d865cd5-6147-49e2-89a9-5b031fcb167c</id>
+      <name>GNDunder</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="5.5" y="4.0"/>
+        <point x="5.6" y="4.05"/>
+        <point x="5.55" y="4.025"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>8b5e5744-0a59-4603-8bbb-787b25cf3a36</id>
+      <name>GND</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="5.8" y="3.3"/>
+        <point x="5.8" y="3.9"/>
+        <point x="5.9" y="4.0"/>
+        <point x="6.2" y="4.1"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="0.7" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>ba28337a-a4a4-47ae-821a-3f2c5205fbba</id>
+      <name>GNDunder</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="5.9" y="4.0"/>
+        <point x="5.8" y="4.05"/>
+        <point x="5.85" y="4.025"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>b212765e-9df7-4eb6-a65f-46233816d8ff</id>
+      <name>VCCunder</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="5.8" y="4.15"/>
+        <point x="5.9" y="4.2"/>
+        <point x="5.85" y="4.175"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="ff9900"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="0.7" unit="mm"/>
+      <layer>_2</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CutLine>
+      <id>24dfa1e9-d3f2-4aed-bdd6-7f7e2bf93bea</id>
+      <name>CL9</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="6.94666667" y="3.35"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>99433139-04e5-4108-8687-051978260c02</id>
+      <name>CL7</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="5.75" y="3.35"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+    <diylc.connectivity.CutLine>
+      <id>40026bcd-3ea5-4bbd-8b44-0d597c4b07e8</id>
+      <name>CL8</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <width value="0.5" unit="mm"/>
+      <length value="2.54" unit="mm"/>
+      <color hex="990099"/>
+      <point x="5.85" y="3.955"/>
+      <orientation>HORIZONTAL</orientation>
+    </diylc.connectivity.CutLine>
+  </components>
+  <groups/>
+  <groupsEx>
+    <group>
+      <componentIds>
+        <uuid>567f1935-af99-462d-a21b-fc79c14138dc</uuid>
+        <uuid>4fb11697-9a70-4755-ae0d-e005dffa37c5</uuid>
+        <uuid>462acab7-c69d-48a5-8887-6a4e3d56448c</uuid>
+        <uuid>4869afb3-94e4-47ff-8e7a-754899a18638</uuid>
+        <uuid>46a1b999-c32a-4957-88f6-45875eed6267</uuid>
+      </componentIds>
+      <name>MP3-TF-16P V3.0</name>
+    </group>
+    <group>
+      <componentIds>
+        <uuid>b35156b9-60b1-4fcd-91fc-eb034553fadc</uuid>
+        <uuid>f4a60895-776d-411b-846f-4fc56589a210</uuid>
+      </componentIds>
+      <name>SPEAKER 3W</name>
+    </group>
+  </groupsEx>
+  <lockedLayers/>
+  <lockedComponents/>
+  <hiddenLayers/>
+  <font name="Dialog.plain" size="14" style="0"/>
+</project>
